@@ -1,16 +1,18 @@
-## Hi there 👋
 
-<!--
-**Fatih3417/Fatih3417** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Fatih
 
-Here are some ideas to get you started:
+## About Me
+- Background in Industrial Engineering and Process Optimization
+- Completed an 11-month Cloud and DevOps training program
+- Practical experience with AWS, Linux, Docker, Kubernetes,
+  Terraform, Ansible and CI/CD
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Current Learning Goals
+- Refresh and strengthen my Cloud and DevOps knowledge
+- Improve Linux and networking skills
+- Strengthen automation and troubleshooting skills
+- Complete hands-on projects through Learn to Cloud
+- Improve cloud security knowledge
+
+## Currently Learning
+Learn to Cloud – Hands-on Practice
